@@ -1,13 +1,15 @@
-<h1 align="left">👋 Hey, What's up?</h1>
-<p align="left">My name is Marco, I'm a passionate developer from Cagliari, Italy.</p>
-<!-- <p>I'm mainly a frontend developer, but I'm also interested in IoT, AI, ML, </p> -->
+<h1 align="left">Marco Angioni – Profile</h1>
+<p align="left">My name is Marco, I'm a web developer from Cagliari, Italy.</p>
+<p>My main focus is frontend, but I also have knowledge on some fullstack topics such as database, hosting & backend.</p>
 
 <!--
-<h2 align="left">About me</h2>
-<p align="left">✨ Creating bugs since 2006<br>📚 I'm currently learning PHP and React<br>🎲 Fun fact: sometimes I may be funny</p> -->
-<!--
-<h2 align="left">🚀 Languages & Tools</h2>
+<h2 align="left">My Stack</h2>
 <div align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="40" alt="nextjs logo"  />
+  <img width="5" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
+  <img width="5" />
+  
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
   <img width="5" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
