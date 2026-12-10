@@ -1,6 +1,6 @@
 <h1 align="left">Marco Angioni – Profile</h1>
 <p align="left">My name is Marco, I'm a web developer from Cagliari, Italy.</p>
-<p>My main focus is frontend, but I also have knowledge on some fullstack topics such as database, hosting & backend.</p>
+<!-- <p>My main focus is frontend, but I also have knowledge on some fullstack topics such as database, hosting & backend.</p> -->
 
 <!--
 <h2 align="left">My Stack</h2>
